@@ -4,7 +4,7 @@ interface productProps{
     title: string;
     description: string;
     imageSrc: string;
-    githubLink: string;
+    githubLink?: string;
 }
 
 export default function Product({title,description,imageSrc,githubLink}: productProps){
