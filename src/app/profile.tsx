@@ -2,7 +2,7 @@ export default function Profile(){
     return (
         <div className="flex justify-center items-center mt-10">
             <div>
-                <img src="./icon.jpg" width={175} height={175} />
+                <img src="./icon.jpg" width={175} height={175} className="rounded" />
             </div>
             <div className="ml-10 text-gray-600">
                 <p className="font-bold text-2xl mb-2">Rento Kunihiro</p>

@@ -1,7 +1,6 @@
-import Image from "next/image";
 import Profile from "./profile"
 import Products from "./products"
-import Skils from "./skils"
+import Skills from "./skills"
 
 export default function Home() {
   return (
@@ -12,7 +11,7 @@ export default function Home() {
       </div>
       <Profile />
       <Products />
-      <Skils />
+      <Skills />
     </div>
   );
 }
