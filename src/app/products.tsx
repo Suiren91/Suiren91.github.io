@@ -20,9 +20,9 @@ const products=[
 ]
 export default function Products(){
     return (
-        <div className="flex flex-col items-center justify-center mt-10">
-            <p className="font-bold text-2xl my-10">Products</p>
-            <div className="flex items-center justify-center">
+        <div className="flex flex-col items-center justify-center mt-10 px-4">
+            <p className="font-bold text-xl sm:text-2xl my-10">Products</p>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl w-full">
                 {products.map((product)=>(
                     <Product key={product.title}{...product} />
                 ))}
