@@ -11,8 +11,8 @@ export default function Skill({name,description,star}: productProps){
     const stars = [...filledStars, ...emptyStars];
 
     return (
-    <div className="flex flex-col items-center rounded-2xl shadow-md p-4 bg-white w-75 mx-5">
-      <h3 className="text-lg font-semibold mb-1">{name}</h3>
+    <div className="flex flex-col items-center rounded-2xl shadow-md p-4 bg-white w-full">
+      <h3 className="text-base sm:text-lg font-semibold mb-1">{name}</h3>
       <div className="flex mb-2">
         {stars.map((star, index) => (
           <span key={index} className={star === '★' ? 'text-yellow-500' : 'text-gray-300'}>
@@ -20,7 +20,7 @@ export default function Skill({name,description,star}: productProps){
           </span>
         ))}
       </div>
-      <p className="text-sm text-gray-600 mb-2">{description}</p>
+      <p className="text-xs sm:text-sm text-gray-600 mb-2">{description}</p>
     </div>
     )
 }

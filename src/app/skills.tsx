@@ -26,9 +26,9 @@ const skills=[
 
 export default function Skills(){
     return (
-        <div className="flex flex-col justify-center items-center">
-            <h1 className="font-bold text-2xl my-10">Skils & Languages</h1>
-            <div className="flex items-center justify-center">
+        <div className="flex flex-col justify-center items-center px-4 pb-10">
+            <h1 className="font-bold text-xl sm:text-2xl my-10">Skils & Languages</h1>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl w-full">
                             {skills.map((skill)=>(
                                 <Skill key={skill.name}{...skill} />
                             ))}
