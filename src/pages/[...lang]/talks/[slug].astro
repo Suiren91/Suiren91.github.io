@@ -1,0 +1,30 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import { langParam, entryLocale, entrySlug, otherLocale, formatDate, localePath, ui } from '../../../i18n';
+
+export async function getStaticPaths() {
+  const all = await getCollection('talks', (e) => !e.data.draft);
+  return all.map((entry) => {
+    const locale = entryLocale(entry);
+    const slug = entrySlug(entry);
+    const hasAlt = all.some((e) => entryLocale(e) === otherLocale(locale) && entrySlug(e) === slug);
+    return { params: { lang: langParam(locale), slug }, props: { entry, locale, hasAlt } };
+  });
+}
+const { entry, locale, hasAlt } = Astro.props;
+const t = ui[locale];
+const path = `/talks/${entrySlug(entry)}/`;
+const { Content } = await render(entry);
+---
+<Base locale={locale} path={path} altPath={hasAlt ? path : undefined} title={entry.data.title} description={entry.data.description}>
+  <h1>{entry.data.title}</h1>
+  <div class="muted">{entry.data.event} · {formatDate(entry.data.date, locale)}</div>
+  <p>
+    {entry.data.slides && <a href={entry.data.slides}>{t.slides}</a>}
+    {entry.data.slides && entry.data.pdf && " · "}
+    {entry.data.pdf && <a href={entry.data.pdf}>{t.pdf}</a>}
+  </p>
+  {entry.data.embed && <iframe class="embed" src={entry.data.embed} title={entry.data.title} loading="lazy" allowfullscreen></iframe>}
+  <div class="prose"><Content /></div>
+</Base>

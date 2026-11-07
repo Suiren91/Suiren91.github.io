@@ -1,0 +1,21 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { localeStaticPaths, ui } from '../../../i18n';
+import { resumes } from '../../../resume';
+
+export const getStaticPaths = localeStaticPaths;
+const { locale } = Astro.props;
+const t = ui[locale];
+---
+<Base locale={locale} path="/resume/" altPath="/resume/" title={t.resume}>
+  <h1>{t.resume}</h1>
+  <ul class="links">
+    {resumes.map((r) => (
+      <li>
+        {r.href
+          ? <a href={r.href} download title={t.download}>{r.label[locale]}</a>
+          : <span class="disabled" aria-disabled="true">{r.label[locale]}</span>}
+      </li>
+    ))}
+  </ul>
+</Base>

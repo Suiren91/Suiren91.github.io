@@ -1,0 +1,26 @@
+---
+import { formatDate, localePath, entrySlug, type Locale } from '../i18n';
+
+interface Props {
+  entries: { id: string; href?: string; data: { title: string; description: string; date?: Date; tags?: string[] } }[];
+  section: 'articles' | 'products' | 'talks';
+  locale: Locale;
+}
+const { entries, section, locale } = Astro.props;
+---
+{entries.length > 0 && (
+  <ul class="list">
+    {entries.map((e) => (
+      <li>
+        {e.href === undefined && section === 'products'
+          ? <span class="title">{e.data.title}</span>
+          : <a class="title" href={e.href ?? localePath(locale, `/${section}/${entrySlug(e)}/`)} {...(e.href && { target: '_blank', rel: 'noopener' })}>{e.data.title}</a>}
+        <div class="muted">
+          {e.data.date && formatDate(e.data.date, locale)}
+          {e.data.tags?.map((tag, i) => <>{(e.data.date || i > 0) && ' · '}<span>{tag}</span></>)}
+        </div>
+        <p>{e.data.description}</p>
+      </li>
+    ))}
+  </ul>
+)}

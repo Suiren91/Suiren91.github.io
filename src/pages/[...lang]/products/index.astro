@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import EntryList from '../../../components/EntryList.astro';
+import { localeStaticPaths, entryLocale, ui } from '../../../i18n';
+
+export const getStaticPaths = localeStaticPaths;
+const { locale } = Astro.props;
+const entries = (await getCollection('products', (e) => entryLocale(e) === locale && !e.data.draft))
+  .sort((a, b) => a.data.title.localeCompare(b.data.title))
+  // Products have no detail page: each item links straight to its repo (or site).
+  .map((e) => ({ ...e, href: e.data.repo ?? e.data.url }));
+const title = ui[locale].nav.products;
+---
+<Base locale={locale} path="/products/" altPath="/products/" title={title}>
+  <h1>{title}</h1>
+  <EntryList entries={entries} section="products" locale={locale} />
+</Base>

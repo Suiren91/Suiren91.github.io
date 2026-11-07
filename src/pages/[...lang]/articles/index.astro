@@ -1,0 +1,16 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import EntryList from '../../../components/EntryList.astro';
+import { localeStaticPaths, entryLocale, ui } from '../../../i18n';
+
+export const getStaticPaths = localeStaticPaths;
+const { locale } = Astro.props;
+const entries = (await getCollection('articles', (e) => entryLocale(e) === locale && !e.data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const title = ui[locale].nav.articles;
+---
+<Base locale={locale} path="/articles/" altPath="/articles/" title={title}>
+  <h1>{title}</h1>
+  <EntryList entries={entries} section="articles" locale={locale} />
+</Base>
