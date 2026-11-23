@@ -92,6 +92,24 @@ const ogImage = new URL('/og.png', Astro.site);
         © {new Date().getFullYear()} {profile.name} · <a href={localePath(locale, '/rss.xml')}>{t.rss}</a></footer>
     </div>
     <script is:inline>
+      document.addEventListener('click', async (e) => {
+        const btn = e.target.closest?.('.code-copy');
+        if (!btn) return;
+        try {
+          await navigator.clipboard.writeText(btn.closest('pre').querySelector('code').textContent);
+        } catch {
+          return;
+        }
+        btn.dataset.copied = '';
+        btn.title = btn.ariaLabel = 'Copied';
+        setTimeout(() => {
+          delete btn.dataset.copied;
+          btn.title = 'Copy';
+          btn.ariaLabel = 'Copy code';
+        }, 1500);
+      });
+    </script>
+    <script is:inline>
       document.getElementById('theme-toggle')?.addEventListener('click', () => {
         const root = document.documentElement;
         const dark = root.dataset.theme

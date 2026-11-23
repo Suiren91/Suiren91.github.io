@@ -11,3 +11,49 @@ Astro で作ったポートフォリオです。コードブロックはこの�
 ```ts
 const greet = (name: string) => `Hello, ${name}`;
 ```
+
+ファイル名を付けることもできます。
+
+```go title="main.go"
+package main
+import net/http
+func main() {}
+```
+
+言語のロゴってかっこいいよね
+
+```kotlin
+fun main(){}
+```
+
+```cpp title="foo.cpp"
+int main(){
+  std::cout << "hello" << std::endl;
+  return 0;
+}
+```
+
+```txt title="foo.txt"
+こんちゃ
+```
+
+```txt
+plain text
+```
+
+```makefile
+all:
+	go build
+```
+
+```cmake
+project(app)
+```
+
+```powershell
+Get-Process
+```
+
+```hdl title="Xor.hdl"
+PARTS: 
+```
