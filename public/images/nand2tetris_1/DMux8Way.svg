@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="480" viewBox="0 0 680 480" role="img">
+<title>DMux8Way</title>
+<desc>DMux を7個、3段のツリー状につないだ 1入力8出力のデマルチプレクサの回路図</desc>
+<g fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M56 230H100"/>
+<path d="M170 215H220V120H270"/>
+<path d="M170 245H220V340H270"/>
+<path d="M340 105H390V65H440"/>
+<path d="M340 135H390V175H440"/>
+<path d="M340 325H390V285H440"/>
+<path d="M340 355H390V395H440"/>
+<path d="M510 50H560"/>
+<path d="M510 80H560"/>
+<path d="M510 160H560"/>
+<path d="M510 190H560"/>
+<path d="M510 270H560"/>
+<path d="M510 300H560"/>
+<path d="M510 380H560"/>
+<path d="M510 410H560"/>
+<path d="M135 265V275"/>
+<path d="M305 155V165"/>
+<path d="M305 375V385"/>
+<path d="M475 100V110"/>
+<path d="M475 210V220"/>
+<path d="M475 320V330"/>
+<path d="M475 430V440"/>
+</g>
+<g fill="none" stroke="#111111" stroke-width="1.5" stroke-linejoin="round">
+<rect x="100" y="195" width="70" height="70" rx="4"/>
+<rect x="270" y="85" width="70" height="70" rx="4"/>
+<rect x="270" y="305" width="70" height="70" rx="4"/>
+<rect x="440" y="30" width="70" height="70" rx="4"/>
+<rect x="440" y="140" width="70" height="70" rx="4"/>
+<rect x="440" y="250" width="70" height="70" rx="4"/>
+<rect x="440" y="360" width="70" height="70" rx="4"/>
+</g>
+<g font-family="sans-serif" fill="#111111" dominant-baseline="central">
+<g font-size="14" font-weight="500">
+<text x="48" y="230" text-anchor="end">in</text>
+<text x="568" y="50" text-anchor="start">a</text>
+<text x="568" y="80" text-anchor="start">e</text>
+<text x="568" y="160" text-anchor="start">c</text>
+<text x="568" y="190" text-anchor="start">g</text>
+<text x="568" y="270" text-anchor="start">b</text>
+<text x="568" y="300" text-anchor="start">f</text>
+<text x="568" y="380" text-anchor="start">d</text>
+<text x="568" y="410" text-anchor="start">h</text>
+</g>
+<g font-size="12" text-anchor="middle">
+<text x="135" y="230">DMux</text>
+<text x="305" y="120">DMux</text>
+<text x="305" y="340">DMux</text>
+<text x="475" y="65">DMux</text>
+<text x="475" y="175">DMux</text>
+<text x="475" y="285">DMux</text>
+<text x="475" y="395">DMux</text>
+<text x="135" y="285">sel[0]</text>
+<text x="305" y="175">sel[1]</text>
+<text x="305" y="395">sel[1]</text>
+<text x="475" y="120">sel[2]</text>
+<text x="475" y="230">sel[2]</text>
+<text x="475" y="340">sel[2]</text>
+<text x="475" y="450">sel[2]</text>
+</g>
+<g font-size="11" fill="#555555">
+<text x="107" y="230" text-anchor="start">in</text>
+<text x="163" y="215" text-anchor="end">a</text>
+<text x="163" y="245" text-anchor="end">b</text>
+<text x="277" y="120" text-anchor="start">in</text>
+<text x="333" y="105" text-anchor="end">a</text>
+<text x="333" y="135" text-anchor="end">b</text>
+<text x="277" y="340" text-anchor="start">in</text>
+<text x="333" y="325" text-anchor="end">a</text>
+<text x="333" y="355" text-anchor="end">b</text>
+<text x="447" y="65" text-anchor="start">in</text>
+<text x="503" y="50" text-anchor="end">a</text>
+<text x="503" y="80" text-anchor="end">b</text>
+<text x="447" y="175" text-anchor="start">in</text>
+<text x="503" y="160" text-anchor="end">a</text>
+<text x="503" y="190" text-anchor="end">b</text>
+<text x="447" y="285" text-anchor="start">in</text>
+<text x="503" y="270" text-anchor="end">a</text>
+<text x="503" y="300" text-anchor="end">b</text>
+<text x="447" y="395" text-anchor="start">in</text>
+<text x="503" y="380" text-anchor="end">a</text>
+<text x="503" y="410" text-anchor="end">b</text>
+</g>
+</g>
+</svg>

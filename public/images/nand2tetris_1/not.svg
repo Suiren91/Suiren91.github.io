@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="180" viewBox="0 0 680 180" role="img">
+<title>Not</title>
+<desc>Nand ゲートの2つの入力を同じ in につなぎ、Not として動作させる回路</desc>
+<g fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 100H150"/>
+<path d="M150 100V85H250"/>
+<path d="M150 100V115H250"/>
+<path d="M318 100H420"/>
+</g>
+<circle cx="150" cy="100" r="3" fill="#111111"/>
+<path d="M250 70H280A30 30 0 0 1 280 130H250Z" fill="none" stroke="#111111" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="314" cy="100" r="4" fill="none" stroke="#111111" stroke-width="1.5"/>
+<g font-family="sans-serif" fill="#111111" text-anchor="middle" dominant-baseline="central">
+<text x="44" y="100" font-size="14" font-weight="500" text-anchor="end">in</text>
+<text x="432" y="100" font-size="14" font-weight="500" text-anchor="start">out</text>
+<text x="272" y="100" font-size="12">Nand</text>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="200" viewBox="0 0 680 200" role="img">
+<title>Or</title>
+<desc>ド・モルガンの法則で Or を Not と And から作った回路図</desc>
+<g fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 60H100"/>
+<path d="M52 140H100"/>
+<path d="M146 60H190V85H250"/>
+<path d="M146 140H190V115H250"/>
+<path d="M310 100H350"/>
+<path d="M396 100H520"/>
+</g>
+<g fill="none" stroke="#111111" stroke-width="1.5" stroke-linejoin="round">
+<path d="M100 40V80L138 60Z"/>
+<circle cx="142" cy="60" r="4"/>
+<path d="M100 120V160L138 140Z"/>
+<circle cx="142" cy="140" r="4"/>
+<path d="M250 70H280A30 30 0 0 1 280 130H250Z"/>
+<path d="M350 80V120L388 100Z"/>
+<circle cx="392" cy="100" r="4"/>
+</g>
+<g font-family="sans-serif" fill="#111111" dominant-baseline="central">
+<text x="44" y="60" font-size="14" font-weight="500" text-anchor="end">a</text>
+<text x="44" y="140" font-size="14" font-weight="500" text-anchor="end">b</text>
+<text x="532" y="100" font-size="14" font-weight="500" text-anchor="start">out</text>
+<text x="123" y="94" font-size="12" text-anchor="middle">Not</text>
+<text x="123" y="174" font-size="12" text-anchor="middle">Not</text>
+<text x="272" y="100" font-size="12" text-anchor="middle">And</text>
+<text x="373" y="136" font-size="12" text-anchor="middle">Not</text>
+</g>
+</svg>

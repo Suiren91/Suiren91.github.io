@@ -50,5 +50,5 @@ export const localeStaticPaths = () => locales.map((locale) => ({ params: { lang
 export const entryLocale = (e: { id: string }) => e.id.split('/')[0] as Locale;
 export const entrySlug = (e: { id: string }) => e.id.split('/').slice(1).join('/');
 
-export const formatDate = (d: Date, l: Locale) =>
-  d.toLocaleDateString(l === 'ja' ? 'ja-JP' : 'en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+export const formatDate = (d: Date, _l?: Locale) =>
+  d.toLocaleDateString('en-US', { year: 'numeric', month: '2-digit', day: '2-digit', timeZone: 'UTC' });

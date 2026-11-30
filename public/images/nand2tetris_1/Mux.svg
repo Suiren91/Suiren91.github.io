@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="280" viewBox="0 0 680 280" role="img">
+<title>Mux</title>
+<desc>Not、Or 2つ、And を組み合わせた 2入力マルチプレクサ</desc>
+<g fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 65H256"/>
+<path d="M52 150H110"/>
+<path d="M90 150V95H256"/>
+<path d="M52 235H256"/>
+<path d="M156 150H190V205H256"/>
+<path d="M310 80H370V135H420"/>
+<path d="M310 220H390V165H420"/>
+<path d="M480 150H580"/>
+</g>
+<circle cx="90" cy="150" r="3" fill="#111111"/>
+<path d="M110 130V170L148 150Z" fill="none" stroke="#111111" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="152" cy="150" r="4" fill="none" stroke="#111111" stroke-width="1.5"/>
+<path d="M250 50Q275 50 310 80Q275 110 250 110Q268 80 250 50Z" fill="none" stroke="#111111" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M250 190Q275 190 310 220Q275 250 250 250Q268 220 250 190Z" fill="none" stroke="#111111" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M420 120H450A30 30 0 0 1 450 180H420Z" fill="none" stroke="#111111" stroke-width="1.5" stroke-linejoin="round"/>
+<g font-family="sans-serif" fill="#111111" dominant-baseline="central">
+<text x="44" y="65" font-size="14" font-weight="500" text-anchor="end">a</text>
+<text x="44" y="150" font-size="14" font-weight="500" text-anchor="end">sel</text>
+<text x="44" y="235" font-size="14" font-weight="500" text-anchor="end">b</text>
+<text x="592" y="150" font-size="14" font-weight="500" text-anchor="start">out</text>
+<text x="133" y="186" font-size="12" text-anchor="middle">Not</text>
+<text x="276" y="80" font-size="12" text-anchor="middle">Or</text>
+<text x="276" y="220" font-size="12" text-anchor="middle">Or</text>
+<text x="446" y="150" font-size="12" text-anchor="middle">And</text>
+</g>
+</svg>

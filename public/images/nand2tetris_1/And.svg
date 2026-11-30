@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="180" viewBox="0 0 680 180" role="img">
+<title>And</title>
+<desc>Nand の出力を Not に通した And の回路図</desc>
+<g fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 85H250"/>
+<path d="M52 115H250"/>
+<path d="M318 100H380"/>
+<path d="M426 100H560"/>
+</g>
+<path d="M250 70H280A30 30 0 0 1 280 130H250Z" fill="none" stroke="#111111" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="314" cy="100" r="4" fill="none" stroke="#111111" stroke-width="1.5"/>
+<path d="M380 80V120L418 100Z" fill="none" stroke="#111111" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="422" cy="100" r="4" fill="none" stroke="#111111" stroke-width="1.5"/>
+<g font-family="sans-serif" fill="#111111" text-anchor="middle" dominant-baseline="central">
+<text x="44" y="85" font-size="14" font-weight="500" text-anchor="end">a</text>
+<text x="44" y="115" font-size="14" font-weight="500" text-anchor="end">b</text>
+<text x="572" y="100" font-size="14" font-weight="500" text-anchor="start">out</text>
+<text x="272" y="100" font-size="12">Nand</text>
+<text x="403" y="140" font-size="12">Not</text>
+</g>
+</svg>

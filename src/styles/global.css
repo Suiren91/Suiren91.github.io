@@ -68,7 +68,22 @@ footer.site { margin: 5rem 0 2rem; padding-top: 1.5rem; border-top: 1px solid va
 .skills dd { margin: 0; }
 .links { list-style: none; padding: 0; display: flex; gap: 1.25rem; flex-wrap: wrap; }
 
+.prose p { margin: 1.25rem 0; }
+.prose li > p { margin: 0.5rem 0; }
+.prose table { border-collapse: collapse; margin: 1.5rem 0; }
+.prose th, .prose td { border: 1px solid var(--line); padding: 0.4rem 0.9rem; }
+.prose th { background: var(--code-bg); }
 .prose img, .prose iframe { max-width: 100%; }
+/* SVG diagrams are black-on-transparent; invert for dark mode */
+:root[data-theme='dark'] .prose img[src$='.svg'] { filter: invert(1); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .prose img[src$='.svg'] { filter: invert(1); }
+}
+/* Footnotes (remark-gfm: [^1]) */
+.prose sup { line-height: 0; }
+.prose section.footnotes { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: 0.875rem; color: var(--muted); }
+.prose section.footnotes h2 { display: none; }
+.prose section.footnotes p { margin: 0.25rem 0; }
 .prose pre { overflow: visible !important; border-radius: 6px; background: var(--code-bg); font-size: 0.875rem; line-height: 1.6; }
 .prose pre code { display: block; overflow-x: auto; }
 .prose code { font-family: var(--mono); font-size: 0.9em; }
