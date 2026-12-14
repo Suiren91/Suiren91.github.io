@@ -13,6 +13,7 @@ const articles = defineCollection({
     date: z.coerce.date(),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
+    comments: z.boolean().default(true),
   }),
 });
 

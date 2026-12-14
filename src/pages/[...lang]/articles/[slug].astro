@@ -1,5 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
+import Comments from '../../../components/Comments.astro';
 import Base from '../../../layouts/Base.astro';
 import { langParam, entryLocale, entrySlug, otherLocale, formatDate, localePath, ui } from '../../../i18n';
 
@@ -22,4 +23,6 @@ const { Content } = await render(entry);
   <div class="muted">{formatDate(entry.data.date, locale)}{entry.data.tags.map((tag) => <> · <a href={localePath(locale, `/articles/tags/${tag}/`)}>{tag}</a></>)}</div>
 
   <div class="prose"><Content /></div>
+
+  {entry.data.comments && <Comments locale={locale} slug={entrySlug(entry)} />}
 </Base>
