@@ -18,6 +18,9 @@ export const ui = {
     switchTo: 'English',
     toggleTheme: 'テーマを切り替え',
     rss: 'RSS',
+    comments: 'コメント',
+    commentsNote: 'コメントの表示・投稿には GitHub アカウントが必要です。ボタンを押すと giscus.app / GitHub に接続します。',
+    loadComments: 'コメントを読み込む',
   },
   en: {
     nav: { home: 'About', products: 'Products', articles: 'Articles', talks: 'Talks', resume: 'Resume' },
@@ -34,6 +37,9 @@ export const ui = {
     switchTo: '日本語',
     toggleTheme: 'Toggle theme',
     rss: 'RSS',
+    comments: 'Comments',
+    commentsNote: 'Posting requires a GitHub account. Clicking the button connects to giscus.app / GitHub.',
+    loadComments: 'Load comments',
   },
 } as const;
 

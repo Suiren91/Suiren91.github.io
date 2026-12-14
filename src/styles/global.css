@@ -147,3 +147,7 @@ footer.site { margin: 5rem 0 2rem; padding-top: 1.5rem; border-top: 1px solid va
 
 /* Link that isn't available yet */
 .disabled { color: var(--muted); opacity: 0.5; cursor: not-allowed; }
+
+.comments { margin-top: 4rem; }
+.comments-load { font: inherit; padding: 0.4rem 1rem; color: var(--fg); background: none; border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+.comments-load:hover { border-color: var(--accent); color: var(--accent); }
