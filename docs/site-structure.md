@@ -51,7 +51,7 @@ src/
     SocialIcon.astro    SVG アイコン(github / x / linkedin / mail)
   pages/[...lang]/      index / products / articles / talks / resume / rss.xml.ts
   styles/global.css     スタイル全部(1ファイル)
-.github/workflows/deploy.yml   main への push で build → GitHub Pages
+.github/workflows/deploy.yaml   main への push で build → GitHub Pages
 ```
 
 ## コンテンツの書き方

@@ -23,5 +23,5 @@ Japanese is the default language; English lives under `/en/`.
 
 ## Deployment
 
-Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and deploys it to GitHub Pages.
+Pushing to `main` runs `.github/workflows/deploy.yaml`, which builds the site and deploys it to GitHub Pages.
 The custom domain is set by `public/CNAME` and `site` in `astro.config.mjs`.

@@ -10,7 +10,7 @@ suiren91.dev(個人ポートフォリオ)を今後触るときのためのメモ
 
 ## 30秒でわかる全体像
 
-- **技術**: Astro 7(静的出力)/ Node >= 22.23.4 / npm。GitHub Pages にカスタムドメイン `suiren91.dev` で公開(`main` への push で `.github/workflows/deploy.yml` がデプロイ)。
+- **技術**: Astro 7(静的出力)/ Node >= 22.23.4 / npm。GitHub Pages にカスタムドメイン `suiren91.dev` で公開(`main` への push で `.github/workflows/deploy.yaml` がデプロイ)。
 - **言語**: 日本語がデフォルト(`/`)、英語は `/en/` 以下。
 - **ページ**: About(トップ)/ Products / Articles / Talks / Resume。
 - **デザイン**: ミニマル。ライト/ダーク両対応。フォントは Noto Sans + Noto Sans JP(セルフホスト)。
