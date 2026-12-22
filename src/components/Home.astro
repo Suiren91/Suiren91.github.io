@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { ui, type Locale } from '../i18n';
+import { ui, localePath, type Locale } from '../i18n';
 import { profile } from '../profile';
 import { inlineLinks } from '../inline';
 
@@ -22,6 +22,7 @@ const t = ui[locale];
       <dd>{s.items.join(' / ')}</dd>
     </>)}
   </dl>
+  <p><a href={localePath(locale, '/skills/')}>{t.skillsDetail}</a></p>
 
   <h2>{t.biography}</h2>
   <dl class="skills bio">

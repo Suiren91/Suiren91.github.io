@@ -5,6 +5,7 @@
 | ページ | 日本語 | 英語 | 中身 |
 | :-- | :-- | :-- | :-- |
 | About(トップ) | `/` | `/en/` | 名前、アイコン、タグライン、自己紹介、スキル、経歴、連絡先(文字リンク) |
+| Skills | `/skills/` | `/en/skills/` | スキル概要、言語・FWの熟練度(5段階のドット)、生成AIへの考え方。中身は `src/skills.ts` |
 | Products | `/products/` | `/en/products/` | 一覧のみ。項目クリックで repo(なければ url)へ直接飛ぶ(新しいタブ)。**詳細ページは無い** |
 | Articles | `/articles/` | `/en/articles/` | 一覧 + 詳細 `/articles/<slug>/` + タグ別 `/articles/tags/<tag>/` |
 | Talks | `/talks/` | `/en/talks/` | 一覧 + 詳細 `/talks/<slug>/`(スライドのリンク / PDF / 埋め込み) |
@@ -12,7 +13,7 @@
 | RSS | `/rss.xml` | `/en/rss.xml` | Articles のフィード |
 | その他 | | | `/sitemap-index.xml`、`/robots.txt`、`/og.png` |
 
-ヘッダーのメニューは **日英どちらでも英語表記**: `About / Products / Articles / Talks / Resume`(`src/i18n.ts` の `nav`)。
+ヘッダーのメニューは **日英どちらでも英語表記**: `About / Skills / Products / Articles / Talks / Resume`(`src/i18n.ts` の `nav`)。
 
 ## ヘッダー / フッター
 
@@ -38,6 +39,7 @@ astro.config.mjs        site=https://suiren91.dev、sitemap、Shiki(ライト/�
 public/                 CNAME / robots.txt / icon.jpg(アバター+favicon, 256px) / og.png(1200x630)
 src/
   profile.ts            名前・アイコンパス・タグライン・自己紹介・スキル・経歴・連絡先(日英)
+  skills.ts             Skills ページの中身(概要・熟練度・生成AIの考え方)
   resume.ts             職務経歴書 PDF の一覧(href が空ならグレーアウト)
   i18n.ts               ロケール定義、UI文言、localePath / langParam / entryLocale / entrySlug / formatDate
   inline.ts             inlineLinks(): [表示](https://...) を <a> に変換(HTMLはエスケープ)

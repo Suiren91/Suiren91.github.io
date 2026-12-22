@@ -21,6 +21,7 @@ const pageTitle = title ? `${title} | ${profile.name}` : profile.name;
 const switchHref = localePath(other, altPath ?? '/' + path.split('/')[1] + (path === '/' ? '' : '/'));
 const nav = [
   { href: '/', label: t.nav.home },
+  { href: '/skills/', label: t.nav.skills },
   { href: '/products/', label: t.nav.products },
   { href: '/articles/', label: t.nav.articles },
   { href: '/talks/', label: t.nav.talks },
