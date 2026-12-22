@@ -20,7 +20,7 @@ export const profile = {
   ],
   // Newest first. `note` is optional.
   biography: [
-    { period: '04.2026 - Present', title: { ja: '日本アイ・ビー・エムデジタルサービス株式会社', en: 'IBM Japan Digital Service' }, note: { ja: 'アプリケーション・スペシャリスト', en: 'Application Specialist' } },
+    { period: '04.2026 - 12.2026', title: { ja: '日本アイ・ビー・エムデジタルサービス株式会社', en: 'IBM Japan Digital Service' }, note: { ja: 'アプリケーション・スペシャリスト', en: 'Application Specialist' } },
     { period: '02.2026', title: { ja: 'ハックツハッカソン ヌーラボカップ出場', en: 'Participated in Hack\'z Hackathon Nulab Cup' }, note: { ja: 'バックエンド(Go)担当．制作物は[こちら](https://topaz.dev/projects/eefaa55e0034dbd7716e)', en: 'Backend (Go). See the project [here](https://topaz.dev/projects/eefaa55e0034dbd7716e).' } },
     { period: '12.2025', title: { ja: 'ハックツハッカソン プテラカップ出場', en: 'Participated in Hack\'z Hackathon Ptera Cup' }, note: { ja: 'バックエンド(Java)担当．制作物は[こちら](https://topaz.dev/projects/25d00c5fb3c16d590d84)', en: 'Backend (Java). See the project [here](https://topaz.dev/projects/25d00c5fb3c16d590d84).' } },
     { period: '09.2025', title: { ja: 'ハックツハッカソン イクチオカップ出場', en: 'Participated in Hack\'z Hackathon Ichthyo Cup' }, note: { ja: 'フロントエンド担当．制作物は[こちら](https://topaz.dev/projects/dccaf2c967726f346261)', en: 'Frontend. See the project [here](https://topaz.dev/projects/dccaf2c967726f346261).' } },
