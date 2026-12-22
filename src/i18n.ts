@@ -4,8 +4,14 @@ export const defaultLocale: Locale = 'ja';
 
 export const ui = {
   ja: {
-    nav: { home: 'About', products: 'Products', articles: 'Articles', talks: 'Talks', resume: 'Resume' },
+    nav: { home: 'About', products: 'Products', articles: 'Articles', talks: 'Talks', resume: 'Resume', skills: 'Skills' },
     skills: 'スキル',
+    skillsDetail: 'スキルの詳細',
+    skillsPage: 'スキル',
+    updated: '更新日',
+    skillsOverview: 'スキル概要',
+    skillsProficiency: '言語・フレームワークと熟練度',
+    skillsAi: '生成AIについて',
     biography: '経歴',
     resume: '職務経歴書',
     contact: '連絡先',
@@ -23,8 +29,14 @@ export const ui = {
     loadComments: 'コメントを読み込む',
   },
   en: {
-    nav: { home: 'About', products: 'Products', articles: 'Articles', talks: 'Talks', resume: 'Resume' },
+    nav: { home: 'About', products: 'Products', articles: 'Articles', talks: 'Talks', resume: 'Resume', skills: 'Skills' },
     skills: 'Skills',
+    skillsDetail: 'Skill details',
+    skillsPage: 'Skills',
+    updated: 'Last updated',
+    skillsOverview: 'Overview',
+    skillsProficiency: 'Languages, frameworks and proficiency',
+    skillsAi: 'Generative AI',
     biography: 'Biography',
     resume: 'Resume',
     contact: 'Contact',
